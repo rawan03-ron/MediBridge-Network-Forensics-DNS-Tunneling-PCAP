@@ -30,10 +30,10 @@
 | **`04:35:10`** | `TCP` (`FIN/ACK`) | Session Teardown | Outbound TCP session closed cleanly via `FIN, ACK` sequence. |
 
 <p align="center">
-  <img src="images/01-initial-dns-http-traffic.jpg" alt="Initial DNS and HTTP Traffic in Wireshark" width="850" />
+  <img src="images/01-initial-dns-http-traffic.png" alt="Initial DNS and HTTP Traffic in Wireshark" width="850" />
 </p>
 <p align="center">
-  <img src="images/02-tcp-http-session-flow.jpg" alt="TCP and HTTP Session Flow to Malicious Server" width="850" />
+  <img src="images/02-tcp-http-session-flow.png" alt="TCP and HTTP Session Flow to Malicious Server" width="850" />
 </p>
 ---
 
@@ -72,7 +72,7 @@ While baseline clinic DNS traffic consists of standard `A/AAAA` lookups to inter
 * **DNS Exfiltration Flag:** **`FLAG{DNS_DRIP_3C1}`** (observed in `TXT` record responses for `izgecr33irhfgx2ekjevaxztimyx2.x2.billing-portal.care`).
 
 <p align="center">
-  <img src="images/04-dns-txt-tunneling-flag.jpg" alt="Wireshark DNS TXT Tunneling Flag" width="850" />
+  <img src="images/04-dns-txt-tunneling-flag.png" alt="Wireshark DNS TXT Tunneling Flag" width="850" />
 </p>
 <p align="center">
   <img src="images/05-base64-payload-decoded.png" alt="Base64 Decoded DNS Exfiltration Chunk" width="850" />
